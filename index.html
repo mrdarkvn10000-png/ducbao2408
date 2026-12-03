@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trường TH - THCS - THPT Nguyễn Thị Minh Khai</title>
+    <style>
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { line-height: 1.7; color: #1e293b; background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); padding-bottom: 30px; }
+        .container { width: 90%; max-width: 1100px; margin: 0 auto; }
+        .section-padding { padding: 50px 0; }
+        .bg-light { background: #ffffff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02); padding: 40px; margin-bottom: 25px; }
+        .section-title { text-align: center; font-size: 1.8rem; margin-bottom: 35px; color: #0c3c60; text-transform: uppercase; font-weight: 800; letter-spacing: 0.5px; }
+        .section-title::after { content: ''; display: block; width: 50px; height: 4px; background: #ffcc00; margin: 8px auto 0; border-radius: 2px; }
+        header { background: rgba(12, 60, 96, 0.96); color: white; padding: 15px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo h1 { font-size: 1.3rem; font-weight: 800; color: #ffffff; }
+        .logo p { font-size: 0.75rem; color: #cbd5e1; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: #f1f5f9; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: all 0.3s ease; padding: 8px 16px; border-radius: 20px; }
+        nav ul li a:hover { color: #0c3c60; background-color: #ffcc00; }
+        .banner { background: linear-gradient(rgba(12, 60, 96, 0.65), rgba(15, 23, 42, 0.8)), url('https://nguyenthiminhkhai.edu.vn') no-repeat center center/cover; height: 350px; display: flex; justify-content: center; align-items: center; text-align: center; color: white; }
+        .banner-content h2 { font-size: 2.2rem; margin-bottom: 12px; font-weight: 800; text-shadow: 0 2px 8px rgba(0,0,0,0.5); }
+        .banner-content p { font-size: 1.1rem; color: #f1f5f9; margin-bottom: 25px; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+        .grid-two-columns { display: flex; gap: 40px; flex-wrap: wrap; margin-bottom: 20px; }
+        .grid-two-columns > div { flex: 1; min-width: 300px; }
+        .grid-three-columns { display: flex; gap: 20px; flex-wrap: wrap; }
+        .card { flex: 1; min-width: 260px; background-color: #ffffff; padding: 25px 20px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.03); border-top: 4px solid #0c3c60; transition: all 0.3s ease; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(12, 60, 96, 0.12); border-top-color: #eab308; }
+        .card h4 { color: #0c3c60; margin-bottom: 10px; font-size: 1.15rem; font-weight: 700; }
+        .card p { font-size: 0.9rem; color: #64748b; text-align: justify; }
+        .form-box { background-color: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.03); border: 1px solid #e2e8f0; }
+        .form-box h4 { margin-bottom: 20px; color: #0c3c60; font-weight: 700; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 0.9rem; color: #334155; }
+        .form-group input { width: 100%; padding: 10px 14px; border: 1.5px solid #cbd5e1; border-radius: 8px; outline: none; font-size: 0.95rem; }
+        .form-group input:focus { border-color: #0c3c60; }
+        .btn-submit { width: 100%; background: linear-gradient(135deg, #0c3c60 0%, #1e3a8a 100%); color: white; padding: 12px; border: none; border-radius: 8px; font-weight: 700; font-size: 1rem; cursor: pointer; }
+        .info-links h4 { color: #0c3c60; margin-bottom: 20px; font-weight: 700; }
+        .info-links ul { list-style: none; }
+        .info-links ul li { margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1.5px dashed #e2e8f0; }
+        .info-links ul li a { color: #475569; text-decoration: none; font-weight: 600; transition: color 0.2s ease; }
+        .sub-list { list-style: disc; padding-left: 20px; margin-top: 5px; color: #475569; font-size: 0.95rem; }
+        footer { background-color: #0f172a; color: #94a3b8; padding: 35px 0; font-size: 0.9rem; margin-top: 50px; border-top: 4px solid #eab308; }
+        .footer-container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+        footer h5 { color: white; font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>NGUYỄN THỊ MINH KHAI</h1>
+                <p>Trường TH - THCS - THPT Chất lượng cao</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#gioi-thieu">Giới Thiệu</a></li>
+                    <li><a href="#tin-tuc">Tin Tức</a></li>
+                    <li><a href="#tuyen-sinh">Tuyển Sinh</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="banner">
+        <div class="banner-content">
+            <h2>NƠI ƯƠM MẦM NHÂN CÁCH VÀ TRÍ TUỆ</h2>
+            <p>Hệ thống giáo dục liên cấp hội nhập – Chất lượng vững bước tương lai</p>
+        </div>
+    </section>
+    <main class="container">
+        <!-- 1. KHU VỰC GIỚI THIỆU ĐẦY ĐỦ THÔNG TIN TRƯỜNG -->
+        <section id="gioi-thieu" class="section-padding bg-light">
+            <h3 class="section-title">Tổng Quan Nhà Trường</h3>
+            
+            <div class="grid-two-columns">
+                <div>
+                    <h4 style="color: #0c3c60; margin-bottom: 10px; font-weight: 700;">1. Lịch sử & Sứ mệnh</h4>
+                    <p style="text-align: justify; margin-bottom: 15px;">Trường TH - THCS - THPT Nguyễn Thị Minh Khai tự hào là hệ thống giáo dục liên cấp chất lượng cao, mang sứ mệnh xây dựng môi trường học tập kỷ cương, tình thương và trách nhiệm. Nhà trường cam kết đào tạo thế hệ học sinh phát triển toàn diện cả về tri thức lẫn nhân cách, chuẩn bị hành trang vững chắc để hội nhập quốc tế.</p>
+                </div>
+                <div>
+                    <h4 style="color: #0c3c60; margin-bottom: 10px; font-weight: 700;">2. Mô hình Đào tạo</h4>
+                    <p style="text-align: justify; margin-bottom: 15px;">Trường tổ chức giảng dạy theo mô hình chất lượng cao học 2 buổi/ngày. Chương trình học tối ưu hóa năng lực cá nhân, kết hợp bám sát khung chuẩn của Bộ Giáo dục và Đào tạo cùng các chương trình công nghệ số, ngoại ngữ tăng cường và kỹ năng mềm hướng nghiệp sớm.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 25px;">
+                <h4 style="color: #0c3c60; margin-bottom: 15px; font-weight: 700;">3. Cơ cấu Tổ chức & Các Phòng Ban</h4>
+                <p style="margin-bottom: 10px;">Bộ máy vận hành của nhà trường được tổ chức bài bản, chuyên nghiệp bao gồm:</p>
+                <ul class="sub-list" style="margin-bottom: 15px;">
+                    <li><strong>Hội đồng trường & Ban giám hiệu:</strong> Chịu trách nhiệm hoạch định chiến lược phát triển dài hạn và quản lý điều hành toàn diện mọi hoạt động giáo dục.</li>
+                    <li><strong>Các tổ chức Đoàn thể:</strong> Tổ chức Công đoàn, Đoàn Thanh niên Cộng sản Hồ Chí Minh hoạt động tích cực, tạo sân chơi bổ ích cho học sinh và gắn kết cán bộ nhân viên.</li>
+                    <li><strong>Các Tổ chuyên môn giảng dạy:</strong> Tổ Toán - Tin học, Tổ Ngữ văn, Tổ Khoa học Tự nhiên (Lý - Hóa - Sinh), Tổ Khoa học Xã hội (Sử - Địa - GDCD) và Tổ Ngoại ngữ luôn đổi mới phương pháp dạy học sáng tạo.</li>
+                    <li><strong>Các phòng chức năng hành chính:</strong> Phòng Kế toán - Tài vụ, Phòng Học vụ - Quản lý học sinh, Bộ phận Y tế học đường và Tổ Bảo vệ - Quản trị cơ sở vật chất.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 2. KHU VỰC TIN TỨC & PHONG TRÀO -->
+        <section id="tin-tuc" class="section-padding bg-light">
+            <h3 class="section-title">Tin Tức & Hoạt Động Nổi Bật</h3>
+            <div class="grid-three-columns">
+                <div class="card">
+                    <h4>Phong Trào Thi Đua 20/11</h4>
+                    <p>Nhà trường vừa qua đã long trọng tổ chức lễ mít tinh và tuyên dương, trao thưởng cho các tập thể lớp cùng giáo viên đạt thành tích xuất sắc trong phong trào thi đua dạy tốt - học tốt chào mừng ngày Nhà giáo Việt Nam.</p>
+                </div>
+                <div class="card">
+                    <h4>Cuộc Thi Hướng Nghiệp Sớm</h4>
+                    <p>Chuỗi hoạt động tọa đàm "Chọn nghề - Chọn tương lai" giúp các em học sinh khối THPT chủ động tiếp cận, định hình năng lực bản thân và tìm hiểu sâu về các nhóm ngành nghề hot trong xã hội hiện đại.</p>
+                </div>
+                <div class="card">
+                    <h4>Giáo Dục An Toàn Không Gian Số</h4>
+                    <p>Hội thảo chuyên đề trang bị cho học sinh toàn trường các kỹ năng nhận diện thông tin xấu độc, phòng chống lừa đảo trực tuyến và xây dựng môi trường ứng xử văn minh trên mạng xã hội.</p>
+                </div>
+            </div>
+        </section>
+        <!-- 3. KHU VỰC TUYỂN SINH -->
+        <section id="tuyen-sinh" class="section-padding bg-light">
+            <h3 class="section-title">Thông Tin Tuyển Sinh</h3>
+            <div class="grid-two-columns">
+                <div class="form-box">
+                    <h4>Đăng Ký Xét Tuyển Năm Học Mới</h4>
+                    <form action="#" method="GET" onsubmit="alert('Hệ thống đã ghi nhận thông tin đăng ký tư vấn tuyển sinh!'); return false;">
+                        <div class="form-group">
+                            <label>Họ và tên phụ huynh:</label>
+                            <input type="text" required placeholder="Ví dụ: Nguyễn Văn A">
+                        </div>
+                        <div class="form-group">
+                            <label>Số điện thoại liên hệ:</label>
+                            <input type="tel" required placeholder="Ví dụ: 0899524646">
+                        </div>
+                        <button type="submit" class="btn-submit">Gửi Đăng Ký Tư Vấn</button>
+                    </form>
+                </div>
+                
+                <div class="info-links">
+                    <h4>Cổng Tra Cứu Nhanh Cho Phụ Huynh</h4>
+                    <ul>
+                        <li><a href="#">Thông báo kế hoạch tuyển sinh các cấp học bằng hình thức xét học bạ.</a></li>
+                        <li><a href="#">Quy định biểu phí, học phí chính thức và các chính sách học bổng khuyến học.</a></li>
+                        <li><a href="#">Thời khóa biểu học tập chi tiết chương trình phát triển kỹ năng buổi chiều.</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div>
+                <h5>Trường TH - THCS - THPT Nguyễn Thị Minh Khai</h5>
+                <p>Địa chỉ cơ sở: 353/30/16 Bùi Thiện Ngộ, Phường Rạch Dừa, Thành Phố Vũng Tàu</p>
+                <p>Hotline hỗ trợ tuyển sinh: 089 952 4646 – 0982 346 625</p>
+                <p>Email liên hệ: c3nguyenthiminhkhai@vungtau.edu.vn</p>
+            </div>
+            <div>
+                <p>&copy; 2026 NTMK School. Bài tập lớn HTML/CSS Tuần 17.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
